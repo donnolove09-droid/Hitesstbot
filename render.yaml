@@ -1,0 +1,15 @@
+services:
+  # Service chính: Telegram bot + có thể bật gen qua lệnh /gen on
+  - type: worker
+    name: freefire-bot
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python telegram_bot.py
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
+      - key: PYTHONUTF8
+        value: "1"
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
