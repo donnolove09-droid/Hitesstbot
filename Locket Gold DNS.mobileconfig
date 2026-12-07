@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
 	<key>PayloadDisplayName</key>
-	<string>LocketGold NPC Ultra</string>
+	<string>LocketGold ASNMOD Ultra</string>
 	<key>PayloadDescription</key>
-	<string>Telegram : t.me/@share_ioss</string>
+	<string>Telegram : t.me/@thelightasean</string>
 	<key>PayloadIdentifier</key>
 	<string>com.anhtu.locketgold.ultra.vip.duckdns</string>
 	<key>PayloadOrganization</key>
-	<string>Chill•Mod</string>
+	<string>QDONENLITE</string>
 	<key>PayloadRemovalDisallowed</key>
 	<false/>
 	<key>PayloadType</key>
@@ -30,7 +30,7 @@
 			<key>PayloadUUID</key>
 			<string>3D8E2A15-6C4F-4E90-B123-56789ABCDEF0</string>
 			<key>PayloadDisplayName</key>
-			<string>VIP DNS Engine (48 Domains)</string>
+			<string>VIP DNS QDONENLITE</string>
 			<key>PayloadDescription</key>
 			<string>Split DNS Singapore; tự nhận diện API Spotify theo vùng. Đăng nhập, kết nối thiết bị và CDN âm thanh dùng địa chỉ máy chủ gốc.</string>
 			<key>DNSSettings</key>
